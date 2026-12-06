@@ -21,7 +21,7 @@ with open(file_path, "r") as file:
 
     createMatrix(vertex)
 
-    for i in range(0, edge):
+    for i in range( edge):
         u_v = file.readline().strip()
         edges = u_v.split()
         matrix[int(edges[0])][int(edges[1])] = 1
