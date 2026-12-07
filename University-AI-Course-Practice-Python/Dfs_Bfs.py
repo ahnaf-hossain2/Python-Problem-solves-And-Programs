@@ -34,7 +34,7 @@ def DFS(currentNode, adjList):
         if neighbour not in exporedSet:
             DFS(neighbour, adjList)
 
-#BFS
+# BFS :
 frontier = deque()
 frontier.append(0) # Starting node
 visited = {0}
