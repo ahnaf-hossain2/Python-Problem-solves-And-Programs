@@ -20,3 +20,12 @@ for i in range(n):
 print(count)
 
 # O(n log n)
+
+arr = [10, 20, 30, 40, 50]
+
+for x in arr:
+    if x == 40:
+        print("Found")
+        break
+
+# Linear Search it's O(n)
