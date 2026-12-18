@@ -1,31 +1,38 @@
-# n = 1000
-# count = 0
-# while n > 1:
-#     n //= 2
-#     count+=1
+arr = [4, 8, 2, 9, 5]
 
-# print(count)
+# O(n)
+for num in arr:
+    print(num, end=" ")
 
-# O(log n)
+print()
 
-n = 1024
-count = 0
-for i in range(n):
-    j = 1
-    while j < n:
-        j *= 2
-        count += 1
-        print(j)
+# O(n)
+sum = 0
+for index in range(len(arr)):
+    sum = sum + arr[index]
 
-print(count)
+# O(n)
+largest = arr[0]
+smallest = arr[0]
+for index in range(len(arr)):
+    if (arr[index] > largest):
+        largest = arr[index]
+    if (arr[index] < smallest):
+        smallest = arr[index]
 
-# O(n log n)
 
-arr = [10, 20, 30, 40, 50]
+def findNum(num, arr):
+    # O(n)
+    for i in range(len(arr)):
+        if arr[i] == num:
+            return i
+    return -1
 
-for x in arr:
-    if x == 40:
-        print("Found")
-        break
+# O(n)
+for index in range(len(arr)):
+    arr[index] = arr[index] * 2
 
-# Linear Search it's O(n)
+
+# Extra qn: What is time and space complexity of this.
+# Time is O(n) worst case.
+# Space is O(1)
