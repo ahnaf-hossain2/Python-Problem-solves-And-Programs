@@ -1,3 +1,5 @@
+# Two pointer sum check
+"""
 arr = [10,20,30,40,55]
 left = 0
 right = len(arr) - 1
@@ -12,3 +14,25 @@ while left < right:
         right -= 1
     elif current_sum < Target:
         left += 1
+"""
+
+# palindrome
+
+"""
+word = "abba"
+
+left = 0
+right = len(word) - 1
+isPalindrome = True
+
+while left < right:
+    if word[left] != word[right]:
+        print("Not palindrome")
+        isPalindrome = False
+        break
+    left+= 1
+    right-=1
+
+if isPalindrome:
+    print("Palindrome")
+"""
